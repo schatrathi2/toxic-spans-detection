@@ -1,4 +1,4 @@
-# Toxic Span Detection
+# Toxic Spans Detection
 
 Code for SI 630 course project on SemEval 2021 Task 5: Toxic Spans Detection.
 
